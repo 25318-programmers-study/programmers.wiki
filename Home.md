@@ -58,7 +58,7 @@ git push
 ![스크린샷 2025-03-21 오후 11 03 34](https://github.com/user-attachments/assets/8ab8c916-62ee-4f7d-abf1-7734280d58f5)
 
 ## 완료된 PR merge하기
-1. 모든 리뷰어(2명 이상)가 approve를 남겼을 경우 
+1. 모든 리뷰어(2명 이상)가 approve를 남겼을 경우 PR 하단에 `merge pull request` 버튼이 활성화 되면 클릭하여 merge 진행
 
 
 
