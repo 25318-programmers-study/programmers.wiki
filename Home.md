@@ -34,4 +34,34 @@ git push
 3. 제목,내용 작성 -> `reviewers`, `assignees`, `labels`, `projects` 설정 -> `create pull request `
 ![스크린샷 2025-03-21 오후 10 39 14](https://github.com/user-attachments/assets/b4851aaa-7f01-494f-be57-edd93e0c5ca4)
 
+## 코드 리뷰 하기
+1. 리뷰를 할 PR 클릭 -> 본문 확인 후 변경된 파일 보기(files changed)
+![스크린샷 2025-03-21 오후 11 01 32](https://github.com/user-attachments/assets/b0465519-5ab0-4156-a638-918bc3b02fa2)
+2. 리뷰 진행
+- 변경된 파일에서 수정요청 & 피드백 & 칭찬 등 남길때는 + 버튼을 클릭하면 코드 선택이 가능합니다.
+- 한번 클릭 시 1줄 선택, 클릭 드래그 시 여러줄 선택
+- 코멘트 작성하고 `start a review`
+![스크린샷 2025-03-21 오후 11 02 15](https://github.com/user-attachments/assets/c2c18629-f50b-4bda-bac8-e0d1dab2f765)
+3. 리뷰 등록
+- Finsh your review 클릭
+- 코멘트 달고, 하단 옵션 선택
+  - comment : 말그대로 그냥 댓글(PR 승인 조건에 들어가지않음)
+  - approve : 승인
+  - request changes : 수정 요청(승인 x)
+- 옵션 선택 후 `submit review` 클릭
+![스크린샷 2025-03-21 오후 11 02 57](https://github.com/user-attachments/assets/9ed8e0dd-3577-4655-9783-71df420dbe82)
+
+## 코드 리뷰 재요청 하기
+1. request changes가 달릴 경우 해당 브랜치에서 수정 진행 후 push
+2. request changes를 달아준 리뷰어에게 `reply` 코멘트(ex: 수정했습니다.) 달아주고, `Re-request Review`로 리뷰 재요청
+- 수정 요청을 확인한 리뷰 작성자는 코멘트 확인 후 `resolve` 클릭 -> `approve` 남겨주기
+![스크린샷 2025-03-21 오후 11 03 34](https://github.com/user-attachments/assets/8ab8c916-62ee-4f7d-abf1-7734280d58f5)
+
+## 완료된 PR merge하기
+1. 모든 리뷰어(2명 이상)가 approve를 남겼을 경우 
+
+
+
+
+
 
